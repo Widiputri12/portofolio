@@ -1,11 +1,46 @@
 /**
  * Default Project Data
- * Diambil langsung dari Laporan Akhir D3 Manajemen Informatika (CV. Widi Elektrical)
- * dan Laporan Praktik Kerja Lapangan (Dinas Perkim Kabupaten Kediri)
+ * Diambil langsung dari:
+ * 1. MDS INSIGHT - Store 220 Kediri Mall Official Internal Sales Automation System (Laravel & Retail Analytics)
+ * 2. Laporan Akhir D3 Manajemen Informatika (CV. Widi Elektrical)
+ * 3. Laporan Praktik Kerja Lapangan (Dinas Perkim Kabupaten Kediri)
  * oleh Widi Putri Audy (NIM: 2331730042)
  */
 
 export const defaultProjects = [
+  {
+    id: "mds-insight-retail-analytics",
+    Title: "MDS INSIGHT — Retail Sales Analytics & Automation System",
+    Description:
+      "Sistem otomasi dan analitik penjualan retail resmi internal Store 220 Kediri Mall (Matahari Department Store). Mengubah pemrosesan data penjualan harian ribuan baris menjadi dashboard eksekutif real-time dengan kalkulasi otomatis DPP/Nett Sales (exclude PPN 11%), tracking komparasi 3 lokasi bazar (L3 Atrium, L1 Simpang Lima Gumul, Bazar Dhoho), engine chunk-based import Excel anti-timeout, visualisasi tren omzet 31 hari, serta rekapitulasi matriks pivot otomatis per brand terlaris (Nevada, Cole, Connexion).",
+    Img: "/assets/projects/mds-insight.jpg",
+    Link: "https://mds-insight.satcloud.tech/",
+    Github: "Private",
+    Category: "Retail Analytics & Web Platform",
+    Role: "Full-Stack Web Developer & Data Specialist (EDP)",
+    Period: "Oktober – November 2026",
+    Institution: "Matahari Department Store (Store 220 Kediri Mall)",
+    TechStack: [
+      "Laravel",
+      "PHP",
+      "MySQL",
+      "Tailwind",
+      "JavaScript",
+      "HTML",
+      "CSS",
+    ],
+    Features: [
+      "Executive Sales Dashboard & Real-Time KPI (Total Nett Sales Rp 108jt+ exclude PPN 11%, 1.564 Qty, 25 Brand Aktif, 1.564 Transaksi)",
+      "Multi-Location Bazaar Performance Tracking (Komparasi performa L3 Atrium, L1 Simpang Lima Gumul, & Bazar Dhoho)",
+      "Chunk-Based Excel Import Engine (Import ribuan baris data transaksi via ImportBatch tracking untuk mencegah memory leak & timeout)",
+      "Automated Clean Data Processing (Pembersihan departemen dept_clean, ekstraksi SKU, dan kalkulasi DPP/Nett otomatis)",
+      "Rekapitulasi Pivot Matrix Otomatis (Otomasi tabel silang antar divisi/brand siap ekspor Excel dalam satu klik)",
+      "Laporan Komprehensif By Brand (Analisis performa & kontribusi Top 5 brand terlaris: Nevada, Cole, Connexion)",
+      "Visualisasi Interaktif Tren Omzet Harian (Grafik fluktuasi pergerakan penjualan dari tanggal 1 s/d 31 setiap bulan)",
+      "Role-Based Access Control & User Management (Hak akses berjenjang Admin EDP & Manajemen Store dengan session terproteksi)",
+      "Desain Neumorphism Modern (Antarmuka clean white-red khas retail modern yang elegan & responsif multi-device)",
+    ],
+  },
   {
     id: "widi-elektrical-web",
     Title: "Sistem Informasi Manajemen Jasa CV Widi Elektrical",

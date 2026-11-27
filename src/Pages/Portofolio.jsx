@@ -13,7 +13,7 @@ import TechStackIcon from "../components/TechStackIcon";
 import AOS from "aos";
 import "aos/dist/aos.css";
 import Certificate from "../components/Certificate";
-import { Code, Award, Boxes, FileSpreadsheet, LayoutGrid, Building2, Wrench } from "lucide-react";
+import { Code, Award, Boxes, FileSpreadsheet, LayoutGrid, Building2, Wrench, ShoppingBag } from "lucide-react";
 import CaseStudyCard from "../components/CaseStudyCard";
 import { caseStudiesData } from "../data/caseStudiesData";
 import { defaultProjects } from "../data/defaultProjects";
@@ -259,6 +259,9 @@ export default function FullWidthTabs() {
 
   const filteredProjects = projects.filter((project) => {
     if (selectedProjectFilter === "all") return true;
+    if (selectedProjectFilter === "mds") {
+      return project.Title?.toLowerCase().includes("mds");
+    }
     if (selectedProjectFilter === "widi") {
       return project.Title?.toLowerCase().includes("widi");
     }
@@ -416,6 +419,19 @@ export default function FullWidthTabs() {
                 >
                   <LayoutGrid className="w-4 h-4" />
                   <span>Semua Proyek</span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => setSelectedProjectFilter("mds")}
+                  className={`px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-300 flex items-center gap-2.5 ${
+                    selectedProjectFilter === "mds"
+                      ? "bg-gradient-to-r from-rose-600 to-red-600 text-white shadow-lg shadow-rose-600/30 scale-105 border border-rose-400/40"
+                      : "bg-white/5 hover:bg-white/10 text-gray-400 hover:text-white border border-white/10"
+                  }`}
+                >
+                  <ShoppingBag className="w-4 h-4 text-rose-400" />
+                  <span>MDS INSIGHT (Laravel/Retail)</span>
                 </button>
 
                 <button
